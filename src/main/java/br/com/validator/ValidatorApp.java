@@ -2,7 +2,7 @@ package br.com.validator;
 
 import java.util.Scanner;
 
-public class CpfValidatorApp {
+public class ValidatorApp {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
